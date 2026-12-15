@@ -1,0 +1,8 @@
+google-genai
+langchain
+streamlit
+langchain-google-genai
+langchain-community
+langchain-text-splitters
+faiss-cpu
+pypdf
