@@ -103,6 +103,8 @@ Berapa saldo kas UPZ masjid X per hari ini?
 
 Sesuai — mengakui data internal/real-time tidak tersedia tanpa mengarang
 
+Uji Kalkulator (terverifikasi): Zakat penghasilan Rp3.000.000/bulan (acuan emas Rp2.458.000/gram, nisab tahunan Rp208.930.000, nisab bulanan Rp17.410.833) -> hasil BELUM mencapai nisab (kekurangan Rp14.410.833), sesuai.
+
 Deploy (Streamlit Community Cloud)
 
 Push ke GitHub (tanpa .env), buat app baru, lalu isi Secrets: GEMINI_API_KEY = "...". Sertakan folder faiss_zakat_db/ di repo atau jalankan ingest.py sebelum deploy dan commit hasilnya (pastikan tidak ada kredensial di dalamnya).
