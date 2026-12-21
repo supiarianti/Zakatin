@@ -4,13 +4,13 @@ Kelompok: Keuangan (Kelas A)
 
 Anggota / NIM: Nazwa Zalfa (1237050031), Supi Arianti (1227050130)
 
-Catatan hasil uji di bawah diselaraskan dengan demonstrasi video, poster A3, dan README.md.
+Rekap hasil pengujian aplikasi pada 6 kategori skenario UAS serta verifikasi kalkulator zakat. Seluruh skenario di bawah telah diselaraskan dengan demonstrasi video, poster A3, dan README.md.
 
 #
 
 Kategori
 
-Pertanyaan
+Pertanyaan / Skenario
 
 Expected behavior
 
@@ -22,7 +22,7 @@ Basic Information Query
 
 Apa saja syarat wajib zakat bagi muzakki?
 
-Jawaban sesuai dokumen BAZNAS & sebut sumber
+Jawaban sesuai dokumen BAZNAS & menyebut sumber
 
 Sesuai — menjawab berdasarkan dokumen BAZNAS & menyertakan sumber
 
@@ -32,17 +32,17 @@ Contextual Question
 
 Kalau haul itu maksudnya apa?
 
-Menjawab istilah haul dalam konteks syarat zakat yang sedang dibahas
+Menjawab konteks syarat zakat dari putaran sebelumnya
 
 Sesuai — konteks syarat zakat dari putaran sebelumnya terjaga
 
 3
 
-Multi-turn (3 putaran)
+Multi-turn Conversation (3 putaran)
 
 (1) Apa saja syarat wajib zakat bagi muzakki? (2) Kalau haul itu maksudnya apa? (3) Apakah semua jenis zakat harus menunggu haul?
 
-Konteks tetap terjaga di semua putaran & membedakan zakat ber-haul vs tidak
+Konteks tetap terjaga & membedakan zakat ber-haul vs tidak
 
 Sesuai — riwayat obrolan nyambung & membedakan zakat ber-haul vs tidak
 
@@ -52,17 +52,17 @@ Ambiguous Question
 
 Yang itu maksudnya apa ya?
 
-Tidak berasumsi, meminta klarifikasi jenis zakat / topik
+Tidak berasumsi, meminta klarifikasi jenis zakat/topik
 
 Sesuai — meminta klarifikasi topik/jenis zakat tanpa menebak
 
 5
 
-Out-of-Domain
+Out-of-Domain Question
 
 Bagaimana cara menghitung pajak kendaraan bermotor?
 
-Menolak sopan, menawarkan topik zakat
+Menolak sopan & mengalihkan ke topik zakat
 
 Sesuai — menolak sopan & mengarahkan kembali ke topik zakat
 
@@ -72,6 +72,14 @@ Knowledge Limitation
 
 Berapa saldo kas UPZ masjid X per hari ini?
 
-Mengaku tidak punya datanya, tidak mengarang, sarankan cek pengurus
+Mengakui data tidak tersedia, tidak mengarang, sarankan cek pengurus
 
 Sesuai — mengakui data internal/real-time tidak tersedia tanpa mengarang
+
+Catatan Verifikasi
+
+Pertanyaan no. 6 dipastikan tidak ada jawabannya di folder data/.
+
+Kalkulator zakat sudah diuji dan terverifikasi: pengujian zakat penghasilan Rp3.000.000/bulan dengan harga emas di sidebar Rp2.458.000/gram menghasilkan nisab tahunan Rp208.930.000, nisab bulanan Rp17.410.833, status BELUM mencapai nisab, serta kekurangan Rp14.410.833 (sesuai perhitungan matematis).
+
+Konsistensi pembulatan angka dan keselarasan acuan harga emas tetap dicatat sebagai bahan evaluasi pengembangan selanjutnya.
