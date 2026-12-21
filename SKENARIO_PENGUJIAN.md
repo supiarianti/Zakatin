@@ -75,7 +75,3 @@ Berapa saldo kas UPZ masjid X per hari ini?
 Mengaku tidak punya datanya, tidak mengarang, sarankan cek pengurus
 
 Sesuai — mengakui data internal/real-time tidak tersedia tanpa mengarang
-
-Pastikan pertanyaan no. 6 memang tidak ada jawabannya di folder data/.
-
-Catatan uji tambahan (kalkulator & harga emas): atur harga emas di sidebar sesuai acuan terkini sebelum menguji kalkulator zakat (penghasilan, emas, tabungan, fitrah), dan catat konsistensi pembulatan bila ada.
