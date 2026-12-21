@@ -8,7 +8,7 @@ Anggota / NIM: Nazwa Zalfa (1237050031), Supi Arianti (1227050130)
 
 Link Aplikasi Live (Deployment): https://zakatin.streamlit.app/
 
-Link Video Pengujian: [Opsional: Masukkan link Google Drive / YouTube]
+Link Video Pengujian: https://drive.google.com/file/d/1LhMr2gG7PQ90zqorxVBdfh3igECgUL8L/view?usp=sharing
 
 Fitur
 
