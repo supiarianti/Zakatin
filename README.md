@@ -2,7 +2,7 @@
 
 Chatbot AI untuk mahasiswa dan generasi muda muslim (18-25 tahun) agar mudah memahami zakat, menghitung zakat, dan memahami istilah keuangan syariah. Dikembangkan dari starter Multazam.
 
-- **Link Aplikasi Live (Deployment):** `[Masukkan URL Streamlit Cloud / deployment]`
+- **Link Aplikasi Live (Deployment):** `[https://zakatin.streamlit.app/]
 - **Link Video Pengujian:** `[Opsional: Masukkan link Google Drive / YouTube]`
 
 ## Fitur
